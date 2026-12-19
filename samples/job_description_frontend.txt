@@ -1,0 +1,14 @@
+Frontend Engineer
+
+We are looking for a Frontend Engineer with at least 3 years of experience to build fast, accessible
+web applications.
+
+Requirements
+- Strong React, TypeScript and JavaScript skills
+- Solid CSS and responsive design experience
+- Experience writing unit and integration testing suites
+- Experience consuming REST API services
+- Daily use of Git and code review
+- Commitment to web accessibility (WCAG)
+
+Nice to have: Next.js, Storybook, CI/CD.

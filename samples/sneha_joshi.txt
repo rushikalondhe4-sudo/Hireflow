@@ -1,0 +1,14 @@
+Sneha Joshi | sneha.joshi@example.com | +91 91234 56780
+
+Summary
+Diploma student in AI and Machine Learning looking for a frontend internship.
+
+Projects
+Portfolio website built with HTML, CSS and JavaScript, hosted using Git and GitHub.
+Resume screening prototype using Python and scikit-learn.
+
+Skills
+HTML, CSS, JavaScript, Python, Git
+
+Education
+Diploma in Artificial Intelligence and Machine Learning, Yashoda Technical Campus
